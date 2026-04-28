@@ -11,3 +11,6 @@ layout: default
 ## This is a small header
 
 This is basic paragraph text.
+
+<img width="614" height="506" alt="image" src="https://github.com/user-attachments/assets/d0dc70fd-72fb-4077-b8a5-73b840ad7ddb" />
+
